@@ -9,3 +9,5 @@
 # Probability
 
 # Distributions
+- Uniform - evert value in `[α, β]` is equally likely.
+- 
