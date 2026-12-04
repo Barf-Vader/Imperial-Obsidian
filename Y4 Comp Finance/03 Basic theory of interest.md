@@ -43,3 +43,14 @@ A bond is a loan you can buy. you pay price today, the borrower pays you a fixed
 # Forward rates
 - forward rate `f_(i,j)` is interest rate agreed today for lending from a future time i to j.
 - Can work it out from spot rates with comparison principle.
+- Locking it for two years same as 1 year now time 1 year fixed rate today.![[Screenshot 2026-12-04 at 23.17.13.png]]![[Screenshot 2026-12-04 at 23.19.49.png]]
+- Implied forward rates, rates actually quoted in market can differ because of market imperfections.
+
+### expectation dynamics
+- Expectation dynamics reads forward rates as the market's forecast of next year's spot rates. 
+- Forward rates also give discount factors between two future dates.
+- Discounting from k back to i in one step equals discounting k->k and then j->i.
+
+# Running present value
+- we can value a stream backwards, one period at a time.
+- Usually we calc PV in one go, but we can calculate same answer by walking back one year at a time.
