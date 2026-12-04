@@ -1,3 +1,2 @@
 - Investment is best described by its cash flow stream: amounts that flow to and from you over time.
 - Investment science is about comparing and valuing and tailoring these streams
-- 
