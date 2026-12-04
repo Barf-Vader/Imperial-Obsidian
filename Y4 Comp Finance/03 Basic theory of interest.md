@@ -16,3 +16,9 @@ Money now is worth more than money later.
 ## Present value: moving money back in time
 Discounting runs compounding in reverse. Asks how much you need today to end up with A later. its A multiplied by discount factor d, d < 1.
 ![[Screenshot 2026-12-04 at 22.28.24.png]]
+
+## Cash flow stream
+`x₀, x₁, …, xₙ` is a list of payments, with `xₖ` arriving at the end of period k. We can move every payment to the end - future value FV, or back to today PV. We discount or compound because money isnt worth same in diff times!!![[Screenshot 2026-12-04 at 22.33.57.png]]
+
+##### Why compare investments using PV?
+Ideal bank charges the same rate for saving and borrowing 
