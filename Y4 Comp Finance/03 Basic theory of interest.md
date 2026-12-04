@@ -34,4 +34,11 @@ NPV above 0 means the investment beats leaving money in the bank.
 - Plotting st against t gives the **spot rate curve**.
 - usually slopes upwards, lender want a higher rate to tie money up for longer.
 - **inverted** when it slopes down. That happens when short-term rates jump and investors expect them to fall back.
+
+Each spot rate gives a growth factor and a discount factor, depending on the compunding convention.![[Screenshot 2026-12-04 at 22.56.33.png]]
+
+## Bonds
+A bond is a loan you can buy. you pay price today, the borrower pays you a fixed amount of interest each year, call the coupon, and repay the face value at the end.
+
+# Forward rates
 - 
