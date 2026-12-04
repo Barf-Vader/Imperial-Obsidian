@@ -21,4 +21,17 @@ Discounting runs compounding in reverse. Asks how much you need today to end up 
 `x₀, x₁, …, xₙ` is a list of payments, with `xₖ` arriving at the end of period k. We can move every payment to the end - future value FV, or back to today PV. We discount or compound because money isnt worth same in diff times!!![[Screenshot 2026-12-04 at 22.33.57.png]]
 
 ##### Why compare investments using PV?
-Ideal bank charges the same rate for saving and borrowing 
+Ideal bank charges the same rate for saving and borrowing, has no fees and treats every amount the same. Two streams are equivalent if such a bank can turn one into the other by lending or saving. 
+
+#### Two streams are equal if and only if their PVs are equal
+
+### NPV Net present value
+The PV of all cash flows, with costs counted as negative. 
+NPV above 0 means the investment beats leaving money in the bank.
+
+# Spot rates: the term structure
+- there isn't one interest rate, Lending for 1 years, 5 years, or 10 years pay a different rate. Spot rate st is the annual rate for money lent from today until time t.
+- Plotting st against t gives the **spot rate curve**.
+- usually slopes upwards, lender want a higher rate to tie money up for longer.
+- **inverted** when it slopes down. That happens when short-term rates jump and investors expect them to fall back.
+- 
