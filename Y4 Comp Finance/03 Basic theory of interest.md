@@ -41,4 +41,5 @@ Each spot rate gives a growth factor and a discount factor, depending on the com
 A bond is a loan you can buy. you pay price today, the borrower pays you a fixed amount of interest each year, call the coupon, and repay the face value at the end.
 
 # Forward rates
-- 
+- forward rate `f_(i,j)` is interest rate agreed today for lending from a future time i to j.
+- Can work it out from spot rates with comparison principle.
