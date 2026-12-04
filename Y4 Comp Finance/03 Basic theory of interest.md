@@ -3,4 +3,11 @@ Money now is worth more than money later.
 - Discounting moves cash backwards, by dividing
 
 # Compounding
-- One year: W1 = W(1 + r), where r is rate. If we have varying rates, W_n = W ∏(1 + r_i)
+- One year: W1 = W(1 + r), where r is rate. If we have varying rates, then we multiply W by (1 + ri) for all rates each year.
+- ![[Screenshot 2026-12-04 at 22.11.42.png]]
+- Seven ten rule - money at 7% doubles in about 10 years, and at 10% in about 7 years.
+
+### Compounding more than once a year
+- Rates are quoted per year (nominal rate r), but interest is often added m times a year. each time you get r/m. Since interest is added more often, it starts earning interest sooner and you end up with more than r over the year.
+- **Effective rate** is the once-a-year rate that gives the same growth.
+- 
