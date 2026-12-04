@@ -10,4 +10,9 @@ Money now is worth more than money later.
 ### Compounding more than once a year
 - Rates are quoted per year (nominal rate r), but interest is often added m times a year. each time you get r/m. Since interest is added more often, it starts earning interest sooner and you end up with more than r over the year.
 - **Effective rate** is the once-a-year rate that gives the same growth.
-- 
+- ![[Screenshot 2026-12-04 at 22.19.47.png]]
+- Note - a loan you don't repay grows by exactly the same formulas.
+
+## Present value: moving money back in time
+Discounting runs compounding in reverse. Asks how much you need today to end up with A later. its A multiplied by discount factor d, d < 1.
+![[Screenshot 2026-12-04 at 22.28.24.png]]
