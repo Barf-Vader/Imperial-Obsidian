@@ -1,0 +1,1 @@
+Fixed income securiy is ownership
